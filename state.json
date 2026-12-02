@@ -1,12 +1,17 @@
 {
-  "updated": "2026-12-01T01:13:52.779479+00:00",
-  "row_count": 624,
-  "raw_bytes": 1163560,
+  "updated": "2026-12-02T01:39:52.607269+00:00",
+  "row_count": 631,
+  "raw_bytes": 1179231,
   "programmes": {
     "0072a2odck": {
       "openingDate": "2026-08-24T00:00:00.000Z",
       "name": "Summer Associate Consultant \u2013 2029 Internship Program",
       "company": "Inizio Ignite"
+    },
+    "08bgg66ol7": {
+      "openingDate": "2026-12-01T00:00:00.000Z",
+      "name": "Asset Management Intern (July 2027 Start)",
+      "company": "JLL"
     },
     "0ji574xrj5": {
       "openingDate": "2026-09-03T00:00:00.000Z",
@@ -122,6 +127,16 @@
       "openingDate": "2026-09-15T00:00:00.000Z",
       "name": "2027 Summer Internship",
       "company": "Graham Capital Management"
+    },
+    "3qmn725nd4": {
+      "openingDate": "2026-11-27T00:00:00.000Z",
+      "name": "Audit Internship Programme 2027",
+      "company": "Standard Chartered"
+    },
+    "3r9lyyu4n7": {
+      "openingDate": "2026-12-05T00:00:00.000Z",
+      "name": "Building Surveying Intern (July 2027 Start)",
+      "company": "JLL"
     },
     "3u0g1uef0a": {
       "openingDate": "2026-08-31T00:00:00.000Z",
@@ -458,6 +473,11 @@
       "name": "Equities Sales and Trading Summer Internship 2027",
       "company": "Liquidnet"
     },
+    "b155i8we5e": {
+      "openingDate": "2026-11-27T00:00:00.000Z",
+      "name": "Commercial Surveying Intern (July 2027 Start)",
+      "company": "JLL"
+    },
     "b5h2vlmj7b": {
       "openingDate": "2026-08-20T00:00:00.000Z",
       "name": "Quantitative Trading Internship (2027 Start)",
@@ -517,6 +537,11 @@
       "openingDate": "2026-09-24T00:00:00.000Z",
       "name": "2027 Summer Internship Program - Systematic Trading",
       "company": "Brevan Howard"
+    },
+    "br88k83y8c": {
+      "openingDate": "2026-12-01T00:00:00.000Z",
+      "name": "Residential Surveying Intern (July 2027 Start)",
+      "company": "JLL"
     },
     "bs8nsgxgt2": {
       "openingDate": "2026-09-28T00:00:00.000Z",
@@ -968,6 +993,11 @@
       "name": "Corporate Banking & Markets Internship",
       "company": "Lloyds Banking Group"
     },
+    "fts0nn1xtu": {
+      "openingDate": "2026-11-29T00:00:00.000Z",
+      "name": "Quantity Surveying Intern (July 2027 Start)",
+      "company": "JLL"
+    },
     "fv4i0rsutg": {
       "openingDate": null,
       "name": "Asset Management Internship - Summer 2027",
@@ -1062,6 +1092,11 @@
       "openingDate": null,
       "name": "Summer Internship 2027",
       "company": "Colliers"
+    },
+    "h50v5gyhho": {
+      "openingDate": "2026-12-01T00:00:00.000Z",
+      "name": "Intern, Infrastructure Investments Summer 2027",
+      "company": "OMERS"
     },
     "h6hoo3cydb": {
       "openingDate": null,
@@ -1739,8 +1774,8 @@
       "company": "Gartner"
     },
     "njh66pwkvk": {
-      "openingDate": null,
-      "name": "Capital Markets Intern - London",
+      "openingDate": "2026-12-01T00:00:00.000Z",
+      "name": "Capital Markets Intern (July 2027 Start)",
       "company": "JLL"
     },
     "nk94lqpsx4": {
