@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-06T15:24:52.618606+00:00",
-  "row_count": 631,
-  "raw_bytes": 1179231,
+  "updated": "2026-12-06T19:56:02.507570+00:00",
+  "row_count": 630,
+  "raw_bytes": 1177854,
   "programmes": {
     "0072a2odck": {
       "openingDate": "2026-08-24T00:00:00.000Z",
@@ -1093,11 +1093,6 @@
       "name": "Summer Internship 2027",
       "company": "Colliers"
     },
-    "h50v5gyhho": {
-      "openingDate": "2026-12-01T00:00:00.000Z",
-      "name": "Intern, Infrastructure Investments Summer 2027",
-      "company": "OMERS"
-    },
     "h6hoo3cydb": {
       "openingDate": null,
       "name": "International Sector Analyst Internship",
@@ -1454,7 +1449,7 @@
       "company": "CFC"
     },
     "kk8tgbn1mu": {
-      "openingDate": null,
+      "openingDate": "2026-11-28T00:00:00.000Z",
       "name": "2027 Quantitative Research Internship",
       "company": "Teza Technologies"
     },
