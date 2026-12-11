@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-11T05:24:08.878020+00:00",
-  "row_count": 630,
-  "raw_bytes": 1177854,
+  "updated": "2026-12-11T23:01:54.240236+00:00",
+  "row_count": 631,
+  "raw_bytes": 1182350,
   "programmes": {
     "0072a2odck": {
       "openingDate": "2026-08-24T00:00:00.000Z",
@@ -1374,7 +1374,7 @@
       "company": "Ankura"
     },
     "jy3r8dloa9": {
-      "openingDate": null,
+      "openingDate": "2026-11-16T00:00:00.000Z",
       "name": "Finance Summer Internship 2027",
       "company": "L'Or\u00e9al"
     },
@@ -1444,8 +1444,8 @@
       "company": "Revolut"
     },
     "ki2ye9ze23": {
-      "openingDate": null,
-      "name": "Insurance Internship - Summer 2027",
+      "openingDate": "2026-12-13T00:00:00.000Z",
+      "name": "Summer Internship 2027",
       "company": "CFC"
     },
     "kk8tgbn1mu": {
@@ -2259,8 +2259,8 @@
       "company": "Quadrature"
     },
     "s07se1yhgq": {
-      "openingDate": null,
-      "name": "Future Stars - Work Experience & Insight Programme",
+      "openingDate": "2026-12-08T00:00:00.000Z",
+      "name": "Future Stars Spring Week 2027 - London",
       "company": "GP Bullhound"
     },
     "s0cxzr84uo": {
@@ -2374,7 +2374,7 @@
       "company": "MUFG"
     },
     "sy6ujhpmmm": {
-      "openingDate": null,
+      "openingDate": "2026-12-10T00:00:00.000Z",
       "name": "2027 Summer Internship Programme",
       "company": "LaSalle"
     },
@@ -2494,14 +2494,19 @@
       "company": "BTG Pactual"
     },
     "twiav5mr2j": {
-      "openingDate": null,
-      "name": "Zeus Internship 2027",
+      "openingDate": "2026-12-14T00:00:00.000Z",
+      "name": "Zeus 2027 Internship",
       "company": "Zeus Capital"
     },
     "twwwd5dcrz": {
       "openingDate": "2026-11-03T00:00:00.000Z",
       "name": "Internship Programme - July 2027",
       "company": "S&W"
+    },
+    "u15x13tz2k": {
+      "openingDate": "2026-12-09T00:00:00.000Z",
+      "name": "Future Stars Spring Week 2027 \u2013 Manchester",
+      "company": "GP Bullhound"
     },
     "u6u7g8623u": {
       "openingDate": "2026-04-03T00:00:00.000Z",
@@ -3049,7 +3054,7 @@
       "company": "CD&R"
     },
     "ywq6th5esp": {
-      "openingDate": null,
+      "openingDate": "2026-12-11T00:00:00.000Z",
       "name": "Investment Management Internship, Summer 2027",
       "company": "Vanguard"
     },
