@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-16T05:37:50.385728+00:00",
+  "updated": "2026-12-16T16:51:54.337842+00:00",
   "row_count": 631,
-  "raw_bytes": 1182350,
+  "raw_bytes": 1183007,
   "programmes": {
     "0072a2odck": {
       "openingDate": "2026-08-24T00:00:00.000Z",
@@ -309,7 +309,7 @@
       "company": "BRG"
     },
     "971tbvetgg": {
-      "openingDate": "2026-11-20T00:00:00.000Z",
+      "openingDate": "2026-12-10T00:00:00.000Z",
       "name": "Summer 2027 Consulting Intern Programme",
       "company": "Control Risks"
     },
@@ -2534,8 +2534,8 @@
       "company": "MKI Global Partners"
     },
     "uhco25svzv": {
-      "openingDate": null,
-      "name": "2027 Summer Analyst - Real Estate Investments",
+      "openingDate": "2026-11-19T00:00:00.000Z",
+      "name": "'27 Summer Analyst \u2013 Real Estate Investments",
       "company": "Welltower"
     },
     "ukoiuzk1z2": {
@@ -2864,8 +2864,8 @@
       "company": "Severn Trent"
     },
     "xetcazb7wg": {
-      "openingDate": null,
-      "name": "Intern (Summer 2027)",
+      "openingDate": "2026-11-10T00:00:00.000Z",
+      "name": "Summer Intern | Competition Practice",
       "company": "Compass Lexecon"
     },
     "xfyqgkgvqu": {
