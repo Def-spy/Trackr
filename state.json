@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-22T13:42:01.740120+00:00",
+  "updated": "2026-12-22T18:49:57.563931+00:00",
   "row_count": 632,
-  "raw_bytes": 1189197,
+  "raw_bytes": 1192102,
   "programmes": {
     "0072a2odck": {
       "openingDate": "2026-08-24T00:00:00.000Z",
@@ -389,7 +389,7 @@
       "company": "Maven Securities"
     },
     "ae3m3m8c82": {
-      "openingDate": null,
+      "openingDate": "2026-12-22T00:00:00.000Z",
       "name": "Private Equity Spring Insight 2027",
       "company": "CD&R"
     },
