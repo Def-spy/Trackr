@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-23T13:20:54.088387+00:00",
-  "row_count": 633,
-  "raw_bytes": 1194410,
+  "updated": "2026-12-23T18:43:33.822551+00:00",
+  "row_count": 635,
+  "raw_bytes": 1198561,
   "programmes": {
     "0072a2odck": {
       "openingDate": "2026-08-24T00:00:00.000Z",
@@ -1598,6 +1598,11 @@
       "name": "Finance Summer Placement",
       "company": "Network Rail"
     },
+    "lqyqifpj5d": {
+      "openingDate": "2026-12-23T00:00:00.000Z",
+      "name": "Commercial Analyst Summer Intern",
+      "company": "Centrica"
+    },
     "ls80h3yvi5": {
       "openingDate": null,
       "name": "Summer Intern",
@@ -2529,7 +2534,7 @@
       "company": "RBC Capital Markets"
     },
     "u90ffc8sht": {
-      "openingDate": null,
+      "openingDate": "2026-12-23T00:00:00.000Z",
       "name": "Finance Summer Internship",
       "company": "Centrica"
     },
@@ -2883,6 +2888,11 @@
       "name": "2027 Summer Internship",
       "company": "Scotiabank"
     },
+    "xihfsjlhmx": {
+      "openingDate": "2026-12-23T00:00:00.000Z",
+      "name": "Business Management Summer Intern",
+      "company": "Centrica"
+    },
     "xiil4fa6jd": {
       "openingDate": null,
       "name": "Business Operations Intern, EMEA MBG",
@@ -2979,8 +2989,8 @@
       "company": "NatWest Markets"
     },
     "y3j1tl8p6b": {
-      "openingDate": null,
-      "name": "2027 Summer Internship Programme",
+      "openingDate": "2026-12-23T00:00:00.000Z",
+      "name": "Summer Internship 2027",
       "company": "BGF"
     },
     "y3w9g98r3u": {
