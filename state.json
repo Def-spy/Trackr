@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-22T18:49:57.563931+00:00",
-  "row_count": 632,
-  "raw_bytes": 1192102,
+  "updated": "2026-12-23T13:20:54.088387+00:00",
+  "row_count": 633,
+  "raw_bytes": 1194410,
   "programmes": {
     "0072a2odck": {
       "openingDate": "2026-08-24T00:00:00.000Z",
@@ -959,7 +959,7 @@
       "company": "Squarepoint Capital"
     },
     "fhy62vq6u6": {
-      "openingDate": null,
+      "openingDate": "2026-12-23T00:00:00.000Z",
       "name": "Investments Summer Internship 2027",
       "company": "LMR Partners"
     },
@@ -2407,6 +2407,11 @@
       "openingDate": null,
       "name": "Summer Internship",
       "company": "Menzies"
+    },
+    "t5sx6ty35f": {
+      "openingDate": "2026-12-23T00:00:00.000Z",
+      "name": "Real Estate Intern, Acquisitions (NY-based, London Track) \u2013 Summer 2028",
+      "company": "Sculptor Capital Management"
     },
     "t6kidzr69g": {
       "openingDate": "2026-08-28T00:00:00.000Z",
