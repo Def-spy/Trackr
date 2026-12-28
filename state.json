@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-27T17:49:39.817233+00:00",
+  "updated": "2026-12-28T15:53:31.246679+00:00",
   "row_count": 635,
-  "raw_bytes": 1198561,
+  "raw_bytes": 1198762,
   "programmes": {
     "0072a2odck": {
       "openingDate": "2026-08-24T00:00:00.000Z",
@@ -2934,7 +2934,7 @@
       "company": "Walter Scott"
     },
     "xphn2iuqk5": {
-      "openingDate": null,
+      "openingDate": "2026-12-28T00:00:00.000Z",
       "name": "Trading Summer Internship 2027",
       "company": "Dare"
     },
